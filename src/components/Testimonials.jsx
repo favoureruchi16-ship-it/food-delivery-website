@@ -3,9 +3,9 @@ import { useState } from "react";
 import { ChevronLeft, ChevronRight, Star } from "lucide-react";
 import "./Testimonials.css";
 
-import customer1 from "../assets/images/customer 1.webp";
-import customer2 from "../assets/images/customer 2.jpg";
-import customer3 from "../assets/images/customer 3.jpg";
+import customer1 from "../assets/images/Customer 1.webp";
+import customer2 from "../assets/images/Customer 2.jpg";
+import customer3 from "../assets/images/Customer 3.jpg";
 
 function Testimonials() {
   const testimonials = [
